@@ -11,9 +11,9 @@
   --sage:#6E7A4F;
   --sage-deep:#515B38;
   --ease:cubic-bezier(.22,.61,.36,1);
-  --serif:"Noto Serif TC",serif;
-  --sans:"Noto Sans TC",sans-serif;
-  --latin:"Cormorant Garamond",serif;
+  --serif:var(--font-noto-serif),"Noto Serif TC",serif;
+  --sans:var(--font-noto-sans),"Noto Sans TC",sans-serif;
+  --latin:var(--font-cormorant),"Cormorant Garamond",serif;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;scroll-padding-top:84px;}
